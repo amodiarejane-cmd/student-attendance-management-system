@@ -3,10 +3,19 @@
 
 namespace App\Models;
 
-class Student
+use Illuminate\Database\Eloquent\Model;
+
+class Student extends Model
 {
-    public $student_id;
-    public $name;
-    public $course;
-    public $year_level;
+    protected $fillable = [
+        'student_number',
+        'name',
+        'course',
+        'year_level'
+    ];
+
+    public function attendances()
+    {
+        return $this->hasMany(Attendance::class);
+    }
 }
