@@ -1,11 +1,27 @@
-# Project Documentation
+# Student Attendance Management System
 
-## Student Attendance Management System
+## 📌 Project Description
+This system helps teachers monitor and record student attendance easily.
 
-This folder contains the screenshots and documentation of the project.
+## ✨ Features
+- ✅ Mark daily attendance
+- ✅ View attendance records
+- ✅ Generate reports
 
-## Project Progress
+## 🛠️ Technologies Used
+- **Backend:** Laravel
+- **Frontend:** Bootstrap
+- **Database:** MySQL
+- **Version Control:** Git & GitHub
 
-- GitHub repository created
-- README file created
-- Gitignore file created
+## 📸 Screenshots
+*(Upload your screenshots inside the docs folder first, then add links here)*
+
+## 📝 Project Progress
+- ✅ GitHub repository created
+- ✅ README file created
+- ✅ .gitignore file created
+- ⬜ Laravel project files uploaded
+- ⬜ Screenshots & documentation added
+- ⬜ Final project completed
+
